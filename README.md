@@ -1,6 +1,6 @@
-# TaskFlow - MERN Task Management System
+# VectorTask - MERN Task Management System
 
-TaskFlow is a high-performance, real-time project management application built with the MERN stack (MongoDB, Express, React, Node.js). Designed with architectural precision and a premium user experience, it enables teams to collaborate seamlessly with instant synchronization across all interfaces.
+VectorTask is a high-performance, real-time project management application built with the MERN stack (MongoDB, Express, React, Node.js). Designed with architectural precision and a premium user experience, it enables teams to collaborate seamlessly with instant synchronization across all interfaces.
 
 ## 🚀 Key Features
 
@@ -86,4 +86,4 @@ The application will be available at `http://localhost:5173`.
 ---
 
 ## 🎨 UI/UX Philosophy
-TaskFlow prioritizes **Architectural Clarity**. Every element is designed to reduce cognitive load while providing maximum information density. The use of vibrant indigo highlights against a clean slate-50 background creates a premium, professional environment for high-performance teams.
+VectorTask prioritizes **Architectural Clarity**. Every element is designed to reduce cognitive load while providing maximum information density. The use of vibrant indigo highlights against a clean slate-50 background creates a premium, professional environment for high-performance teams.

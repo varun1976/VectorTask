@@ -34,10 +34,10 @@ const Sidebar = () => {
       <div className="p-6">
         <div className="flex items-center gap-3 mb-10">
           <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">
-            A
+            V
           </div>
           <div>
-            <h1 className="text-xl font-bold text-slate-900 tracking-tight leading-tight">The Architect</h1>
+            <h1 className="text-xl font-bold text-slate-900 tracking-tight leading-tight">VectorTask</h1>
             <p className="text-[10px] text-slate-500 font-medium uppercase tracking-wider">Premium Edition</p>
           </div>
         </div>

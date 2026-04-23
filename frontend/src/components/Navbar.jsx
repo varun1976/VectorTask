@@ -12,8 +12,10 @@ const Navbar = () => {
         <div className="flex justify-between h-16">
           <div className="flex">
             <Link to="/" className="flex-shrink-0 flex items-center gap-2">
-              <LayoutDashboard className="h-6 w-6 text-indigo-600" />
-              <span className="font-bold text-xl text-gray-900">TaskFlow</span>
+              <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">
+                V
+              </div>
+              <span className="font-bold text-xl text-gray-900 tracking-tight">VectorTask</span>
             </Link>
           </div>
           <div className="flex items-center">

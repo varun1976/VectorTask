@@ -10,7 +10,7 @@ const Login = () => {
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [isLoading, setIsLoading] = useState(false);
-  
+
   const navigate = useNavigate();
 
   const handleLogin = async (e) => {
@@ -35,13 +35,13 @@ const Login = () => {
 
   return (
     <div className="min-h-screen bg-[#F8F9FB] flex flex-col justify-center items-center p-4 font-sans">
-      
+
       {/* Branding */}
       <div className="flex items-center gap-2 mb-10">
         <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">
-          A
+          V
         </div>
-        <h1 className="text-xl font-bold text-slate-900 tracking-tight">Architect</h1>
+        <h1 className="text-xl font-bold text-slate-900 tracking-tight">VectorTask</h1>
       </div>
 
       {/* Header text */}
@@ -53,7 +53,7 @@ const Login = () => {
       {/* Main Form Card */}
       <div className="bg-white p-8 sm:p-10 rounded-2xl w-full max-w-[420px] shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100/50">
         <form onSubmit={handleLogin} className="space-y-6">
-          
+
           {error && (
             <div className="bg-red-50 text-red-600 text-sm p-3 rounded-lg border border-red-100 flex items-center justify-center font-medium">
               {error}
@@ -126,6 +126,13 @@ const Login = () => {
           Sign up for free
         </Link>
       </p>
+
+      {/* Signature */}
+      <div className="fixed bottom-6 right-8 flex items-center gap-1.5 opacity-80 hover:opacity-100 transition-opacity cursor-default select-none hidden md:flex">
+        <span className="text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em]">Architected with</span>
+        <span className="text-indigo-600 text-xs animate-pulse">💙</span>
+        <span className="text-[10px] font-bold text-indigo-600 uppercase tracking-[0.2em]">by Varun</span>
+      </div>
     </div>
   );
 };
